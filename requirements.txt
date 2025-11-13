@@ -1,0 +1,6 @@
+streamlit
+numpy
+streamlit
+joblib
+nltk
+scikit-learn
